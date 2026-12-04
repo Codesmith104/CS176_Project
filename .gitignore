@@ -1,0 +1,18 @@
+# Course directions & milestone report drafts
+directions.txt
+Project_Proposal*.md
+Project_Progress_Report*.md
+Project_Final_Report*.md
+Old Projects/
+build_submission_artifacts.py
+submission/
+*.pptx
+
+# Raw dataset cache
+movies_cache.json
+
+# OS and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
